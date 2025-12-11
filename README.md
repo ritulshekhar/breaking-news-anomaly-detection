@@ -165,7 +165,3 @@ See `.env.example` for all configuration options. Key settings:
 - `INGEST_MIN_INTERVAL_SECONDS`: How often to fetch news (default: 60)
 - `DEFAULT_TIMEZONE`: Timezone for UI (default: Asia/Kolkata)
 
-## License
-
-MIT
-
